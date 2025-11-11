@@ -1,0 +1,57 @@
+<!doctype html>
+---
+const { title } = Astro.props;
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #d3a8d3;
+        margin: 0;
+        padding: 0;
+      }
+      header, footer {
+        background-color: #a06a92;
+        color: rgb(78, 25, 78);
+        text-align: center;
+        padding: 1rem;
+      }
+      nav a {
+        color: rgb(78, 25, 74);
+        margin: 0 10px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      main {
+        padding: 2rem;
+        max-width: 900px;
+        margin: auto;
+      }
+      footer {
+        margin-top: 2rem;
+        font-size: 0.9rem;
+      }
+	  </style>
+  </head>
+  <body>
+    <header>
+      <h1>Nuestro Portafolio</h1>
+      <nav>
+        <a href="/">Inicio</a>
+        <a href="/ammy">Ammy</a>
+        <a href="/bri">Bri</a>
+      </nav>
+    </header>
+
+    <main>
+      <slot /> 
+    </main>
+
+    <footer> 2025 Ammy y Bri- 2DO INF</footer>
+  </body>
+</html>
